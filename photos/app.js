@@ -1682,6 +1682,7 @@
     $('#mineLoading').hidden = false;
     $('#mineGrid').innerHTML = '';
     $('#mineEmpty').hidden = true;
+    $('#mineHead').hidden = true;
     try {
       const r = DEMO ? { items: demoMine.slice() } : await api({ action: 'mine' }, 2);
       mine.items = r.items || [];
@@ -1699,6 +1700,7 @@
     const grid = $('#mineGrid');
     grid.innerHTML = '';
     $('#mineEmpty').hidden = mine.items.length > 0;
+    $('#mineHead').hidden = !mine.items.length;
     mine.items.forEach(it => {
       const b = document.createElement('button');
       b.type = 'button';
