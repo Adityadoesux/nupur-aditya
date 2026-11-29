@@ -1212,7 +1212,7 @@
     $('#pushTitle').textContent = on ? 'Updates are on' : 'Get updates on your phone';
     $('#pushSub').textContent = on ? "We'll notify you when things start."
       : blocked ? 'Notifications are blocked. Turn them on in your browser settings.'
-      : "Lunch, haldi, pickups. We'll let you know when things start.";
+      : "We'll let you know about timings, changes and when things start.";
     $('#pushBtn').hidden = on || blocked;
     $('#pushBtn').textContent = isIOS && !isStandalone ? 'How to turn on' : 'Turn on';
   }
