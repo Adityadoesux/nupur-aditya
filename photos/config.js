@@ -36,6 +36,7 @@ window.WP_CONFIG = {
   // Once live, edit it from the Schedule tab with your admin link; edits are saved in your Google Sheet.
   SCHEDULE: [
     { id: 'e01', icon: '🌿', title: 'Mehendi',            day: '2026-11-30', start: '18:30', end: '22:30', venue: 'RBI Colony, Hauz Khas' },
+    { id: 'e07', icon: '💛', title: "Groom's Haldi",      day: '2026-12-01', start: '10:30', end: '',      venue: 'Sai Dham' },
     { id: 'e02', icon: '💍', title: 'Engagement',         day: '2026-12-01', start: '19:00', end: '23:30', venue: 'Silver Oak Hall, India Habitat Centre' },
     { id: 'e03', icon: '🥁', title: 'Baraat welcome',     day: '2026-12-02', start: '15:00', end: '15:30', venue: 'Jhankar Banquets & Lawns' },
     { id: 'e04', icon: '💐', title: 'Varmala & pheras',   day: '2026-12-02', start: '15:30', end: '19:00', venue: 'Monument Lawn' },
