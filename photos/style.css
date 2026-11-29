@@ -1051,3 +1051,7 @@ body.view-updates .bnav, body.view-home .bnav {
 
 .mine-empty-h { margin: 0 0 8px; font-family: var(--serif); font-size: 24px; font-weight: 600; color: var(--ink); }
 .empty-mine p { max-width: 300px; margin-left: auto; margin-right: auto; line-height: 1.5; }
+
+/* simpler announcements empty state */
+.ann-empty { padding: 32px 20px 30px; background: none; border: 0; }
+.ann-empty-art { display: block; width: 96px; height: auto; margin: 0 auto 14px; }
